@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Departure board with flipping letters: Tariful Hoque. CSE graduate, AI and machine learning, software QA, UI/UX." width="100%">
+  <img src="assets/hero-v2.svg" alt="Departure board with flipping letters: Tariful Hoque. CSE graduate, AI and machine learning, software QA, UI/UX." width="100%">
 </p>
 
 <p align="center">
   <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ffb000?style=for-the-badge&logo=googlechrome&logoColor=0b0d10" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="https://img.shields.io/badge/LinkedIn-ffb000?style=for-the-badge&logoColor=0b0d10" alt="LinkedIn"></a>
   <a href="mailto:tarifulhoque347@gmail.com"><img src="https://img.shields.io/badge/Email-ffb000?style=for-the-badge&logo=gmail&logoColor=0b0d10" alt="Email"></a>
-  <a href="https://internshipportfoloi2.netlify.app/"><img src="https://img.shields.io/badge/Internship_log-14171c?style=for-the-badge&logo=bookstack&logoColor=ffb000" alt="Internship log"></a>
+  <a href="https://tariful-internship-portfolio.vercel.app"><img src="https://img.shields.io/badge/Internship_log-14171c?style=for-the-badge&logo=bookstack&logoColor=ffb000" alt="Internship log"></a>
   <a href="https://github.com/Majortarif"><img src="https://img.shields.io/badge/@Majortarif-14171c?style=for-the-badge&logo=github&logoColor=ffb000" alt="GitHub Majortarif"></a>
   <a href="https://github.com/LCTarif"><img src="https://img.shields.io/badge/@LCTarif-14171c?style=for-the-badge&logo=github&logoColor=ffb000" alt="GitHub LCTarif"></a>
 </p>
@@ -22,7 +22,7 @@ I am a CSE graduate from Dhaka. I take a messy, real problem, turn it into a sma
 | | |
 |---|---|
 | **Now** | IT Intern at **YSSE**, AI Integration & Cybersecurity wing (Sep 2026 – present) |
-| **This month** | **Team Lead, Group 5** at YSSE INNOVATION 1.0, the inter-wing hackathon |
+| **This month** | **Team Lead, Group 5** at YSSE INNOVATION 1.0, the inter-wing hackathon, where we built ResQNet |
 | **Studied** | B.Sc. in CSE. Thesis: air quality prediction for Dhaka with machine learning |
 | **Good at** | Shipping web apps with AI inside, then testing them like a QA engineer |
 | **This account** | Team and hackathon work. Personal projects live on [@Majortarif](https://github.com/Majortarif) and [@LCTarif](https://github.com/LCTarif) |
@@ -30,21 +30,37 @@ I am a CSE graduate from Dhaka. I take a messy, real problem, turn it into a sma
 ## `PLATFORM 2` · Departures
 
 <p align="center">
-  <img src="assets/departures.svg" alt="Project departures board: Jachai on Vercel, Beporowa, MessMate BD and Portfolio 2026 on Netlify. All live." width="100%">
+  <img src="assets/departures-v2.svg" alt="Project departures board: ResQNet, TourBuzz BD and Jachai on Vercel, Beporowa, MessMate BD and Portfolio 2026 on Netlify. All live." width="100%">
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://resqnet-bd.vercel.app/drill"><img src="assets/shot-resqnet.jpg" alt="ResQNet control room in the Drill, with made-up cases" width="100%"></a>
+<h3>RN01 · ResQNet</h3>
+Flood rescue for Bangladesh that keeps working without internet: every SOS on one map, the most urgent first. Built by Group 5 at YSSE INNOVATION 1.0, with me as team lead. Not connected to official rescue teams.
+<br><br>
+<a href="https://resqnet-bd.vercel.app/drill"><b>Try the Drill</b></a> · <a href="https://github.com/tariful-hoque-dev/group5-ysse-innovation">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tourbuzz-bd-five.vercel.app"><img src="assets/shot-tourbuzz.jpg" alt="TourBuzz BD screenshot" width="100%"></a>
+<h3>TB02 · TourBuzz BD</h3>
+Group travel for Bangladesh: 64 districts and 289 places on a map, trip planning, shared costs, group chat and safety tools. 575 automated tests.
+<br><br>
+<a href="https://tourbuzz-bd-five.vercel.app"><b>Live</b></a> · <a href="https://github.com/LCTarif/tourbuzz-bd">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://jachai-fact-check.vercel.app"><img src="assets/shot-jachai.jpg" alt="Jachai screenshot" width="100%"></a>
-<h3>JC01 · Jachai (যাচাই)</h3>
-Bangla fact-checking hub with a Gemini claim analyzer, a RAG evidence checker and human review. Security assessed, 74 automated tests.
+<h3>JC03 · Jachai (যাচাই)</h3>
+Bangla fact-checking hub with a Gemini claim analyzer, a RAG evidence checker, a machine learning check and human review. Security assessed, 126 automated tests.
 <br><br>
 <a href="https://jachai-fact-check.vercel.app"><b>Live</b></a> · <a href="https://github.com/LCTarif/jachai-ai-fake-news-hub">Source</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://beporowa.netlify.app"><img src="assets/shot-beporowa.jpg" alt="Beporowa screenshot" width="100%"></a>
-<h3>BP02 · বেপরোয়া (Beporowa)</h3>
+<h3>BP04 · বেপরোয়া (Beporowa)</h3>
 Bangla-first browser street racer set in Dhaka, with rain, traffic and police chases.
 <br><br>
 <a href="https://beporowa.netlify.app"><b>Play</b></a> · <a href="https://github.com/LCTarif/beporowa">Source</a>
@@ -53,14 +69,14 @@ Bangla-first browser street racer set in Dhaka, with rain, traffic and police ch
 <tr>
 <td width="50%" valign="top">
 <a href="https://messmate-bd.netlify.app"><img src="assets/shot-messmate.jpg" alt="MessMate BD screenshot" width="100%"></a>
-<h3>MM03 · MessMate BD</h3>
+<h3>MM05 · MessMate BD</h3>
 Meal, bazar and bill manager for bachelor messes, with Google and email login.
 <br><br>
 <a href="https://messmate-bd.netlify.app"><b>Live</b></a> · <a href="https://github.com/Majortarif/messmate-bd">Source</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="assets/shot-portfolio.jpg" alt="Portfolio screenshot" width="100%"></a>
-<h3>PF04 · Portfolio 2026</h3>
+<h3>PF06 · Portfolio 2026</h3>
 All my projects, experience and photos in one place.
 <br><br>
 <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><b>Visit</b></a>
@@ -72,13 +88,13 @@ All my projects, experience and photos in one place.
 
 ## `PLATFORM 3` · Internship log, YSSE
 
-<a href="https://internshipportfoloi2.netlify.app/"><img src="assets/shot-intern.jpg" alt="Internship portfolio website" width="100%"></a>
+<a href="https://tariful-internship-portfolio.vercel.app"><img src="assets/shot-intern-v2.jpg" alt="Internship portfolio website" width="100%"></a>
 
-Every week of the internship is on my **[internship log](https://internshipportfoloi2.netlify.app/)**. The main line:
+Every week of the internship is on my **[internship log](https://tariful-internship-portfolio.vercel.app)**. The main line:
 
 - **Jachai, one project across seven assignments.** A Bangla fact-check web app, a Sheets and Looker Studio pipeline, AI plus human review, an AI classifier, a Gemini analyzer, a RAG checker and an AI security assessment with fixes.
 - **Software testing.** Postman, Playwright, k6 and OWASP ZAP on Jachai, then fixed what the tests found. SQA bug reports for a live alumni site (25 unique bugs, team report) and for Jachai's public site (34 bugs, all fixed).
-- **Hackathon.** Leading Group 5 at YSSE INNOVATION 1.0: Bangla planning guides, a 36-hour team workflow and the team repo.
+- **Hackathon.** Led Group 5 at YSSE INNOVATION 1.0: Bangla planning guides, a 36-hour team workflow, the team repo and [ResQNet](https://resqnet-bd.vercel.app) live by the deadline.
 
 ## `PLATFORM 4` · Cargo: tools I used (Oct – Dec 2026)
 
@@ -99,11 +115,11 @@ Every week of the internship is on my **[internship log](https://internshipportf
 | Where | Link |
 |---|---|
 | Portfolio | [myupdatedpersonalportfoloiwebsite.netlify.app](https://myupdatedpersonalportfoloiwebsite.netlify.app/) |
-| Internship log | [internshipportfoloi2.netlify.app](https://internshipportfoloi2.netlify.app/) |
+| Internship log | [tariful-internship-portfolio.vercel.app](https://tariful-internship-portfolio.vercel.app) |
 | LinkedIn | [tariful-hoque-582321259](https://www.linkedin.com/in/tariful-hoque-582321259/) |
 | Email | [tarifulhoque347@gmail.com](mailto:tarifulhoque347@gmail.com) |
 | GitHub, main | [@Majortarif](https://github.com/Majortarif): most of my projects |
-| GitHub, games and Jachai | [@LCTarif](https://github.com/LCTarif) |
+| GitHub, Jachai, TourBuzz BD and my game | [@LCTarif](https://github.com/LCTarif) |
 | GitHub, team | **@tariful-hoque-dev**: this account |
 
 <p align="center"><i>Open to roles in AI and ML engineering, data science and software QA. Say hi on LinkedIn or by email.</i></p>
