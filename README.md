@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ffb000?style=for-the-badge&logo=googlechrome&logoColor=0b0d10" alt="Portfolio"></a>
+  <a href="https://tariful-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ffb000?style=for-the-badge&logo=googlechrome&logoColor=0b0d10" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="https://img.shields.io/badge/LinkedIn-ffb000?style=for-the-badge&logoColor=0b0d10" alt="LinkedIn"></a>
   <a href="mailto:tarifulhoque347@gmail.com"><img src="https://img.shields.io/badge/Email-ffb000?style=for-the-badge&logo=gmail&logoColor=0b0d10" alt="Email"></a>
   <a href="https://tariful-internship-portfolio.vercel.app"><img src="https://img.shields.io/badge/Internship_log-14171c?style=for-the-badge&logo=bookstack&logoColor=ffb000" alt="Internship log"></a>
@@ -37,7 +37,7 @@ I am a CSE graduate from Dhaka. I take a messy, real problem, turn it into a sma
 ## `PLATFORM 2` · Departures
 
 <p align="center">
-  <img src="assets/departures-v2.svg" alt="Project departures board: ResQNet, TourBuzz BD and Jachai on Vercel, Beporowa, MessMate BD and Portfolio 2026 on Netlify. All live." width="100%">
+  <img src="assets/departures-v3.svg" alt="Project departures board: ResQNet, TourBuzz BD, Jachai and Portfolio 2026 on Vercel, Beporowa and MessMate BD on Netlify. All live." width="100%">
 </p>
 
 <table>
@@ -82,11 +82,11 @@ Meal, bazar and bill manager for bachelor messes, with Google and email login.
 <a href="https://messmate-bd.netlify.app"><b>Live</b></a> · <a href="https://github.com/Majortarif/messmate-bd">Source</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="assets/shot-portfolio.jpg" alt="Portfolio screenshot" width="100%"></a>
+<a href="https://tariful-portfolio.vercel.app/"><img src="assets/shot-portfolio-v2.jpg" alt="Portfolio screenshot" width="100%"></a>
 <h3>PF06 · Portfolio 2026</h3>
 All my projects, experience and photos in one place.
 <br><br>
-<a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><b>Visit</b></a>
+<a href="https://tariful-portfolio.vercel.app/"><b>Visit</b></a> · <a href="https://github.com/tariful-hoque-dev/tariful-portfolio">Source</a>
 </td>
 </tr>
 </table>
@@ -121,7 +121,7 @@ Every week of the internship is on my **[internship log](https://tariful-interns
 
 | Where | Link |
 |---|---|
-| Portfolio | [myupdatedpersonalportfoloiwebsite.netlify.app](https://myupdatedpersonalportfoloiwebsite.netlify.app/) |
+| Portfolio | [tariful-portfolio.vercel.app](https://tariful-portfolio.vercel.app/) |
 | Internship log | [tariful-internship-portfolio.vercel.app](https://tariful-internship-portfolio.vercel.app) |
 | LinkedIn | [tariful-hoque-582321259](https://www.linkedin.com/in/tariful-hoque-582321259/) |
 | Email | [tarifulhoque347@gmail.com](mailto:tarifulhoque347@gmail.com) |
