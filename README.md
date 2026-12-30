@@ -2,6 +2,13 @@
   <img src="assets/hero-v2.svg" alt="Departure board with flipping letters: Tariful Hoque. CSE graduate, AI and machine learning, software QA, UI/UX." width="100%">
 </p>
 
+<h3 align="center">AI Engineer &amp; Full-Stack Developer</h3>
+
+<p align="center">
+  RAG, ML, Prompt Engineering &amp; AI Integration | Frontend, Backend &amp; Database | AI UI/UX &amp; SQA<br>
+  Building Real-World Solutions | YSSE | CSE Graduate (East West University)
+</p>
+
 <p align="center">
   <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ffb000?style=for-the-badge&logo=googlechrome&logoColor=0b0d10" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="https://img.shields.io/badge/LinkedIn-ffb000?style=for-the-badge&logoColor=0b0d10" alt="LinkedIn"></a>
